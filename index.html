@@ -11,11 +11,46 @@
 <meta property="og:url" content="https://clcltr.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23ff7a1a'/%3E%3Cpath d='M8 12h16M8 20h16' stroke='%23191b1d' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>clcltr</strong> <span>Six kinds of everyday sums, written as sentences you fill in.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/clcltr/clcltr.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <header><h1>Everyday calculators</h1><nav id="nav" aria-label="Calculators"></nav></header>
 <main id="calcs"></main>
 <p id="toast" role="status"></p>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What can you work out here?</h2><div>
+<p class="gd-lead">clcltr is a page of calculators for the sums that come up in normal life: a percentage, a discount, a tip split between friends, a unit you don’t know, the days until a date, or a loan payment. Each one reads as a sentence with gaps, so there is nothing to learn.</p>
+<p>It also counts more carefully than most. Many calculators store decimals approximately, which is how 0.1 + 0.2 can become 0.30000000000000004. This one uses exact fractions, rounds only for display, and writes “About” when it has rounded.</p>
+<h3>Who it’s for</h3>
+<ul><li>Shoppers checking a sale price</li><li>Friends sharing a restaurant bill</li><li>Cooks, travellers and students converting units</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Find the sentence</h3><p>Use the buttons at the top to jump to percentages, discounts, tips, units, dates or loans.</p></li>
+<li><h3>Type over the numbers</h3><p>The answer changes as you type. There is no equals button to press.</p></li>
+<li><h3>Read the small print</h3><p>Below the answer you’ll find extra detail, such as how much you save.</p></li>
+<li><h3>Copy the link</h3><p>Each calculation has its own link that opens with the same numbers.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>Splitting a bill</h3><p class="gd-l">You enter</p><pre tabindex="0">86.40 plus an 18% tip, split between 3</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">33.99 each
+Tip 15.55, total 101.95</pre><p>101.95 doesn’t divide evenly, so 1 person pays 33.99 and 2 pay 33.98.</p></div>
+<div class="gd-ex"><h3>A marathon in kilometres</h3><p class="gd-l">You enter</p><pre tabindex="0">26.2 miles in km</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">42.1648128 km</pre></div>
+<div class="gd-ex"><h3>What a loan really costs</h3><p class="gd-l">You enter</p><pre tabindex="0">200,000 at 6% over 30 years</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">1,199.10 a month
+231,676.38 of interest in total</pre><p>You pay back more than twice what you borrowed.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>How do I type decimals?</h3>
+<p>Use a point, as in 1234.50. Commas between thousands are fine. If you type 1,5 the page asks what you mean instead of guessing.</p>
+<h3>Is what I type private?</h3>
+<p>It is not sent to us. It does go into the page address after the #, so it stays in your browser history and in any link you share.</p>
+<h3>Can I trust the loan figure?</h3>
+<p>Use it as an estimate. It assumes a fixed rate, equal monthly payments and no fees.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Sums use exact fractions and round only for display. "About" means the answer was rounded. The page address holds what you typed, so a copied link opens the same calculation.</p>
 <p>Open source under MIT. <a href="https://github.com/clcltr/clcltr.github.io">Code and issues on GitHub</a></p></footer>
 <script type="module" src="app.js"></script>
